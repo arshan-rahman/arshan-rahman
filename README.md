@@ -37,7 +37,7 @@ B.Tech Computer Science and Engineering student specializing in AI & ML.
 
 **Tools**
 
-<img src="https://skillicons.dev/icons?i=vscode,git,github,googlecolab,mongodb,mysql&theme=dark" />
+<img src="https://skillicons.dev/icons?i=vscode,git,github,mongodb,mysql&theme=dark" />
 
 ---
 
