@@ -76,17 +76,29 @@ B.Tech Computer Science and Engineering student specializing in AI & ML.
 
 ### CONNECT
 
+
+### CONNECT
+
 <div align="center">
 
 <a href="https://github.com/arshan-rahman">
 <img src="https://img.shields.io/badge/GitHub-1A1B27?style=for-the-badge&logo=github&logoColor=BB9AF7" />
 </a>
-
-<a href="https://profile371.wordpress.com/personal-portfolio/">
-<img src="https://img.shields.io/badge/Portfolio-1A1B27?style=for-the-badge&logo=googlechrome&logoColor=7AA2F7" />
+<a href="https://www.linkedin.com/in/arshan-rahman/">
+<img src="https://img.shields.io/badge/LinkedIn-1A1B27?style=for-the-badge&logo=linkedin&logoColor=7AA2F7" />
+</a>
+<a href="https://x.com/arshan_rah07">
+<img src="https://img.shields.io/badge/X-1A1B27?style=for-the-badge&logo=x&logoColor=C0CAF5" />
+</a>
+<a href="https://arshan-rahman.github.io/Portfolio/#home">
+<img src="https://img.shields.io/badge/Portfolio-1A1B27?style=for-the-badge&logo=googlechrome&logoColor=7DCFFF" />
+</a>
+<a href="https://www.kaggle.com/arshanrahman">
+<img src="https://img.shields.io/badge/Kaggle-1A1B27?style=for-the-badge&logo=kaggle&logoColor=7DCFFF" />
 </a>
 
 </div>
+
 
 <div align="center">
 
