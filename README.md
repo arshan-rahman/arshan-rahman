@@ -53,17 +53,6 @@ B.Tech Computer Science and Engineering student specializing in AI & ML.
 ---
 
 
-### GITHUB ACTIVITY
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=arshan-rahman&show_icons=true&theme=tokyonight&hide_border=true&bg_color=1A1B27&title_color=BB9AF7&text_color=C0CAF5&icon_color=7AA2F7" height="165" />
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=arshan-rahman&layout=compact&theme=tokyonight&hide_border=true&bg_color=1A1B27&title_color=BB9AF7&text_color=C0CAF5" height="165" />
-
-</div>
-
-
 ### CONTRIBUTIONS
 
 <div align="center">
@@ -73,9 +62,6 @@ B.Tech Computer Science and Engineering student specializing in AI & ML.
 </div>
 
 ---
-
-### CONNECT
-
 
 ### CONNECT
 
